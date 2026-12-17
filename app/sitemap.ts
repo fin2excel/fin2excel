@@ -72,6 +72,18 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: 'daily',
       priority: 0.9,
     },
+    {
+      url: 'https://www.fin2excel.com/privacy',
+      lastModified: new Date('2026-12-14'),
+      changeFrequency: 'yearly',
+      priority: 0.5,
+    },
+    {
+      url: 'https://www.fin2excel.com/terms',
+      lastModified: new Date('2026-12-14'),
+      changeFrequency: 'yearly',
+      priority: 0.5,
+    },
   ]
 
   let blogUrls: MetadataRoute.Sitemap = []

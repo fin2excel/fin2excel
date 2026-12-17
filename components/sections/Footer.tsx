@@ -191,9 +191,9 @@ export function Footer() {
             </a>
           </div>
           <div className="flex gap-8">
-            <Link href="#" className="hover:text-white transition-colors duration-300">Privacy</Link>
-            <Link href="#" className="hover:text-white transition-colors duration-300">Regulatory</Link>
-            <Link href="#" className="hover:text-white transition-colors duration-300">Terms</Link>
+            <Link href="/privacy" className="hover:text-white transition-colors duration-300">Privacy</Link>
+            <Link href="/contact" className="hover:text-white transition-colors duration-300">Regulatory</Link>
+            <Link href="/terms" className="hover:text-white transition-colors duration-300">Terms</Link>
           </div>
         </motion.div>
       </div>
