@@ -179,15 +179,15 @@ export function Footer() {
               className="flex items-center gap-2 group hover:text-white transition-colors duration-300"
             >
               <span className="text-[8px] tracking-[0.2em]">DEVELOPED BY</span>
-              <div className="relative w-4 h-4 overflow-hidden rounded-[2px] transition-transform duration-300 group-hover:scale-110">
+              <div className="relative w-24 h-14 overflow-hidden rounded-[2px] bg-white transition-transform duration-300 group-hover:scale-105">
                 <Image 
-                  src="/assets/vistar-logo.svg" 
-                  alt="vistar.tech logo" 
+                  src="/assets/vistar-intelligence-logo.png"
+                  alt="Vistar Intelligence logo: Intelligence for What's Next"
                   fill 
+                  sizes="96px"
                   className="object-contain"
                 />
               </div>
-              <span className="font-bold tracking-widest text-[9px]">VISTAR.TECH</span>
             </a>
           </div>
           <div className="flex gap-8">

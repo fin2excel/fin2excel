@@ -248,6 +248,12 @@ export default function ContactPage() {
                   )}
 
                   <div className="pt-10">
+                    <p className="mb-6 text-xs leading-relaxed text-swiss-dark-gray/70 text-center">
+                      By submitting this enquiry, you agree to our{" "}
+                      <a href="/terms" className="text-swiss-blue hover:underline">Terms &amp; Conditions</a>
+                      {" "}and acknowledge our{" "}
+                      <a href="/privacy" className="text-swiss-blue hover:underline">Privacy Policy</a>.
+                    </p>
                     <button 
                       disabled={formState === "sending"}
                       className="w-full py-6 bg-swiss-blue text-swiss-bg text-xs font-bold tracking-[0.6em] uppercase hover:bg-swiss-black transition-all duration-700 disabled:opacity-50"
